@@ -1,0 +1,51 @@
+body {
+	margin: 100px auto;
+    width: 700px;
+	background-color: rgb(250, 250, 230);
+	font-family: Lora;
+	color: rgb(100, 100, 100 );
+}
+h1 {
+	font-family: Helvetica;
+	font-weight: 900;
+	letter-spacing: 3spx;
+}
+a {
+	text-decoration: none;
+	color: salmon;
+	font-weight: bold;
+	transition: color 0.3s ease;
+}
+a:hover {
+	color: rgb(250, 158, 144 );
+
+}
+.img-circle {
+ border-radius: 5%;
+}
+.shadowed {
+	box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.1);
+}
+.div-box {
+	background: white;
+    padding: 10px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 7px;
+    color: rgb(250, 108, 94 );
+    margin: 10px;
+}
+p {
+	color: 	dimgray;
+}
+
+@media (max-width: 750px) {
+	.div-box {
+		width: 500px;
+	}
+}
+
+@media (max-width: 500px) {
+	.div-box {
+		width: 400px;
+	}
+}
